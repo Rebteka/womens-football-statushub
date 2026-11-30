@@ -1061,10 +1061,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1573656@anstoss
 DTSTAMP:20261209T160000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
+DTSTART:20261209T160000Z
+DTEND:20261209T180000Z
 SUMMARY:Athletic Club – Deportivo Alavés
-DESCRIPTION:Liga F · 13. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Liga F · 13. Spieltag
 LOCATION:Lezama Facilities\, Lezama
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1573656.ht
  ml
@@ -1072,20 +1072,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1573657@anstoss
 DTSTAMP:20261209T160000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
+DTSTART:20261209T160000Z
+DTEND:20261209T180000Z
 SUMMARY:Atletico Madrid – Granad. Tenerife
-DESCRIPTION:Liga F · 13. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Liga F · 13. Spieltag
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1573657.ht
  ml
 END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1573659@anstoss
 DTSTAMP:20261209T160000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
+DTSTART:20261209T160000Z
+DTEND:20261209T180000Z
 SUMMARY:Barcelona – Espanyol
-DESCRIPTION:Liga F · 13. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Liga F · 13. Spieltag
 LOCATION:Estadi Johan Cruyff\, Barcelona
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1573659.ht
  ml
@@ -1093,10 +1093,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1573663@anstoss
 DTSTAMP:20261209T160000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
+DTSTART:20261209T160000Z
+DTEND:20261209T180000Z
 SUMMARY:Sevilla – Granada
-DESCRIPTION:Liga F · 13. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Liga F · 13. Spieltag
 LOCATION:Estadio Jesus Navas\, Sevilla
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1573663.ht
  ml
@@ -1104,10 +1104,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1573660@anstoss
 DTSTAMP:20261209T160000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
+DTSTART:20261209T160000Z
+DTEND:20261209T180000Z
 SUMMARY:Deportivo de La Coruña – Real Sociedad
-DESCRIPTION:Liga F · 13. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Liga F · 13. Spieltag
 LOCATION:Estadio Municipal de Riazor
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1573660.ht
  ml
@@ -1115,20 +1115,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1573662@anstoss
 DTSTAMP:20261209T160000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
+DTSTART:20261209T160000Z
+DTEND:20261209T180000Z
 SUMMARY:Real Madrid – Madrid CFF
-DESCRIPTION:Liga F · 13. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Liga F · 13. Spieltag
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1573662.ht
  ml
 END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1573661@anstoss
 DTSTAMP:20261209T160000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
+DTSTART:20261209T160000Z
+DTEND:20261209T180000Z
 SUMMARY:Eibar – Edf Logrono
-DESCRIPTION:Liga F · 13. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Liga F · 13. Spieltag
 LOCATION:Estadio Municipal de Ipurua\, Eibar
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1573661.ht
  ml
@@ -1136,10 +1136,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1573658@anstoss
 DTSTAMP:20261209T160000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
+DTSTART:20261209T160000Z
+DTEND:20261209T180000Z
 SUMMARY:FC Levante Badalona – Valencia
-DESCRIPTION:Liga F · 13. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Liga F · 13. Spieltag
 LOCATION:Estadi Municipal de Badalona\, Badalona
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1573658.ht
  ml

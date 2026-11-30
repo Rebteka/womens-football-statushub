@@ -142,10 +142,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1573663@anstoss
 DTSTAMP:20261209T160000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
+DTSTART:20261209T160000Z
+DTEND:20261209T180000Z
 SUMMARY:Sevilla – Granada
-DESCRIPTION:Liga F · 13. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Liga F · 13. Spieltag
 LOCATION:Estadio Jesus Navas\, Sevilla
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1573663.ht
  ml
