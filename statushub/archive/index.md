@@ -5,4 +5,4 @@ title: Archiv
 
 # Archiv
 
-- [Statushub 2026-12-01](2026-12-01.html)
+- [Statushub 2026-12-02](2026-12-02.html)
