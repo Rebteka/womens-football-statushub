@@ -558,10 +558,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1601299@anstoss
 DTSTAMP:20261212T140000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTART:20261212T140000Z
+DTEND:20261212T160000Z
 SUMMARY:Juventus – Como
-DESCRIPTION:Serie A Femminile · 9. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Serie A Femminile · 9. Spieltag
 LOCATION:Stadio Vittorio Pozzo\, Biella
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1601299.ht
  ml
@@ -569,10 +569,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1601301@anstoss
 DTSTAMP:20261212T140000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTART:20261212T140000Z
+DTEND:20261212T160000Z
 SUMMARY:Sassuolo – Lazio
-DESCRIPTION:Serie A Femminile · 9. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Serie A Femminile · 9. Spieltag
 LOCATION:Stadio Enzo Ricci\, Sassuolo
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1601301.ht
  ml
@@ -580,10 +580,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1601297@anstoss
 DTSTAMP:20261212T140000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTART:20261212T140000Z
+DTEND:20261212T160000Z
 SUMMARY:Roma – Inter Mailand
-DESCRIPTION:Serie A Femminile · 9. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Serie A Femminile · 9. Spieltag
 LOCATION:Stadio Tre Fontane\, Rome
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1601297.ht
  ml
@@ -591,10 +591,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1601296@anstoss
 DTSTAMP:20261212T140000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTART:20261212T140000Z
+DTEND:20261212T160000Z
 SUMMARY:AC Milan – Fiorentina
-DESCRIPTION:Serie A Femminile · 9. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Serie A Femminile · 9. Spieltag
 LOCATION:Centro Sportivo Peppino Vismara\, Milan
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1601296.ht
  ml
@@ -602,10 +602,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1601300@anstoss
 DTSTAMP:20261212T140000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTART:20261212T140000Z
+DTEND:20261212T160000Z
 SUMMARY:Napoli – Ternana
-DESCRIPTION:Serie A Femminile · 9. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Serie A Femminile · 9. Spieltag
 LOCATION:Stadio Giuseppe Piccolo\, Cercola
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1601300.ht
  ml
@@ -613,10 +613,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1601298@anstoss
 DTSTAMP:20261212T140000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTART:20261212T140000Z
+DTEND:20261212T160000Z
 SUMMARY:Como 1907 – Parma
-DESCRIPTION:Serie A Femminile · 9. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Serie A Femminile · 9. Spieltag
 LOCATION:Stadio Giuseppe Sinigaglia\, Como
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1601298.ht
  ml

@@ -272,10 +272,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1601297@anstoss
 DTSTAMP:20261212T140000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTART:20261212T140000Z
+DTEND:20261212T160000Z
 SUMMARY:Roma – Inter Mailand
-DESCRIPTION:Serie A Femminile · 9. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Serie A Femminile · 9. Spieltag
 LOCATION:Stadio Tre Fontane\, Rome
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1601297.ht
  ml

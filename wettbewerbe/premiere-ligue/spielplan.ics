@@ -649,20 +649,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1580960@anstoss
 DTSTAMP:20261212T160000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTART:20261212T160000Z
+DTEND:20261212T180000Z
 SUMMARY:Montpellier – Strasbourg
-DESCRIPTION:Première Ligue · 11. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Première Ligue · 11. Spieltag
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1580960.ht
  ml
 END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1580962@anstoss
 DTSTAMP:20261212T160000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTART:20261212T160000Z
+DTEND:20261212T180000Z
 SUMMARY:Paris FC – Marseille
-DESCRIPTION:Première Ligue · 11. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Première Ligue · 11. Spieltag
 LOCATION:Stade Charlety\, Paris
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1580962.ht
  ml
@@ -670,10 +670,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1580959@anstoss
 DTSTAMP:20261212T160000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTART:20261212T160000Z
+DTEND:20261212T180000Z
 SUMMARY:FC Fleury 91 – Le Havre
-DESCRIPTION:Première Ligue · 11. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Première Ligue · 11. Spieltag
 LOCATION:Terrain Walter Felder\, Fleury Merogis
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1580959.ht
  ml
@@ -681,10 +681,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1580961@anstoss
 DTSTAMP:20261212T160000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTART:20261212T160000Z
+DTEND:20261212T180000Z
 SUMMARY:Nantes – Lyon
-DESCRIPTION:Première Ligue · 11. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Première Ligue · 11. Spieltag
 LOCATION:Stade Marcel Saupin\, Nantes
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1580961.ht
  ml
@@ -692,20 +692,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1585119@anstoss
 DTSTAMP:20261212T160000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTART:20261212T160000Z
+DTEND:20261212T180000Z
 SUMMARY:Saint-Malo – Lens
-DESCRIPTION:Première Ligue · 11. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Première Ligue · 11. Spieltag
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1585119.ht
  ml
 END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1581017@anstoss
 DTSTAMP:20261212T160000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTART:20261212T160000Z
+DTEND:20261212T180000Z
 SUMMARY:Toulouse – Paris Saint Germain
-DESCRIPTION:Première Ligue · 11. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Première Ligue · 11. Spieltag
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1581017.ht
  ml
 END:VEVENT
