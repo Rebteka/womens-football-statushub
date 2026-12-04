@@ -222,10 +222,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1573664@anstoss
 DTSTAMP:20261213T160000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART:20261213T160000Z
+DTEND:20261213T180000Z
 SUMMARY:Deportivo Alavés – Real Madrid
-DESCRIPTION:Liga F · 14. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Liga F · 14. Spieltag
 LOCATION:Estadio Mendizorrotza\, Vitoria-Gasteiz
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1573664.ht
  ml

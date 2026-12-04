@@ -1147,10 +1147,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1573671@anstoss
 DTSTAMP:20261213T160000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART:20261213T160000Z
+DTEND:20261213T180000Z
 SUMMARY:Valencia – Barcelona
-DESCRIPTION:Liga F · 14. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Liga F · 14. Spieltag
 LOCATION:Estadio Antonio Puchades\, Valencia
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1573671.ht
  ml
@@ -1158,10 +1158,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1573670@anstoss
 DTSTAMP:20261213T160000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART:20261213T160000Z
+DTEND:20261213T180000Z
 SUMMARY:Real Sociedad – Atletico Madrid
-DESCRIPTION:Liga F · 14. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Liga F · 14. Spieltag
 LOCATION:Instalaciones de Zubieta\, Lasarte-Oria
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1573670.ht
  ml
@@ -1169,20 +1169,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1573665@anstoss
 DTSTAMP:20261213T160000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART:20261213T160000Z
+DTEND:20261213T180000Z
 SUMMARY:Granad. Tenerife – Eibar
-DESCRIPTION:Liga F · 14. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Liga F · 14. Spieltag
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1573665.ht
  ml
 END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1573667@anstoss
 DTSTAMP:20261213T160000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART:20261213T160000Z
+DTEND:20261213T180000Z
 SUMMARY:Espanyol – Sevilla
-DESCRIPTION:Liga F · 14. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Liga F · 14. Spieltag
 LOCATION:Ciutat Esportiva Dani Jarque
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1573667.ht
  ml
@@ -1190,10 +1190,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1573669@anstoss
 DTSTAMP:20261213T160000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART:20261213T160000Z
+DTEND:20261213T180000Z
 SUMMARY:Madrid CFF – FC Levante Badalona
-DESCRIPTION:Liga F · 14. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Liga F · 14. Spieltag
 LOCATION:Estadio Fernando Torres\, Fuenlabrada
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1573669.ht
  ml
@@ -1201,20 +1201,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1573666@anstoss
 DTSTAMP:20261213T160000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART:20261213T160000Z
+DTEND:20261213T180000Z
 SUMMARY:Edf Logrono – Deportivo de La Coruña
-DESCRIPTION:Liga F · 14. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Liga F · 14. Spieltag
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1573666.ht
  ml
 END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1573664@anstoss
 DTSTAMP:20261213T160000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART:20261213T160000Z
+DTEND:20261213T180000Z
 SUMMARY:Deportivo Alavés – Real Madrid
-DESCRIPTION:Liga F · 14. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Liga F · 14. Spieltag
 LOCATION:Estadio Mendizorrotza\, Vitoria-Gasteiz
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1573664.ht
  ml
@@ -1222,10 +1222,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1573668@anstoss
 DTSTAMP:20261213T160000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART:20261213T160000Z
+DTEND:20261213T180000Z
 SUMMARY:Granada – Athletic Club
-DESCRIPTION:Liga F · 14. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Liga F · 14. Spieltag
 LOCATION:Ciudad Deportiva del Granada
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1573668.ht
  ml

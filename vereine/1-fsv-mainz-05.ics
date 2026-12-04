@@ -150,10 +150,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1593189@anstoss
 DTSTAMP:20261213T130000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART:20261213T130000Z
+DTEND:20261213T150000Z
 SUMMARY:1. FC Union Berlin – 1. FSV Mainz 05
-DESCRIPTION:Frauen-Bundesliga · 12. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Frauen-Bundesliga · 12. Spieltag
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1593189.ht
  ml
 END:VEVENT

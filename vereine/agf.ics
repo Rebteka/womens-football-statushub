@@ -191,10 +191,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1582176@anstoss
 DTSTAMP:20261213T130000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART:20261213T130000Z
+DTEND:20261213T150000Z
 SUMMARY:FC Copenhagen – AGF
-DESCRIPTION:Kvindeliga · 18. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Kvindeliga · 18. Spieltag
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1582176.ht
  ml
 END:VEVENT

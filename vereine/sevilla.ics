@@ -153,10 +153,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1573667@anstoss
 DTSTAMP:20261213T160000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART:20261213T160000Z
+DTEND:20261213T180000Z
 SUMMARY:Espanyol – Sevilla
-DESCRIPTION:Liga F · 14. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Liga F · 14. Spieltag
 LOCATION:Ciutat Esportiva Dani Jarque
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1573667.ht
  ml

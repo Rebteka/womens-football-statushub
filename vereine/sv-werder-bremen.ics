@@ -153,10 +153,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1593190@anstoss
 DTSTAMP:20261213T130000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART:20261213T130000Z
+DTEND:20261213T150000Z
 SUMMARY:SV Werder Bremen – Eintracht Frankfurt
-DESCRIPTION:Frauen-Bundesliga · 12. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Frauen-Bundesliga · 12. Spieltag
 LOCATION:Weserstadion Platz 11\, Bremen
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1593190.ht
  ml

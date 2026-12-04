@@ -863,10 +863,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1593187@anstoss
 DTSTAMP:20261213T130000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART:20261213T130000Z
+DTEND:20261213T150000Z
 SUMMARY:TSG Hoffenheim – Hamburger SV
-DESCRIPTION:Frauen-Bundesliga · 12. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Frauen-Bundesliga · 12. Spieltag
 LOCATION:Dietmar-Hopp Stadion\, Sinsheim
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1593187.ht
  ml
@@ -874,10 +874,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1593184@anstoss
 DTSTAMP:20261213T130000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART:20261213T130000Z
+DTEND:20261213T150000Z
 SUMMARY:Bayer 04 Leverkusen – 1. FC Köln
-DESCRIPTION:Frauen-Bundesliga · 12. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Frauen-Bundesliga · 12. Spieltag
 LOCATION:Ulrich-Haberland-Stadion\, Leverkusen
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1593184.ht
  ml
@@ -885,10 +885,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1593185@anstoss
 DTSTAMP:20261213T130000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART:20261213T130000Z
+DTEND:20261213T150000Z
 SUMMARY:FC Bayern München – 1. FC Nürnberg
-DESCRIPTION:Frauen-Bundesliga · 12. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Frauen-Bundesliga · 12. Spieltag
 LOCATION:FC Bayern Campus\, Munich
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1593185.ht
  ml
@@ -896,10 +896,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1593186@anstoss
 DTSTAMP:20261213T130000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART:20261213T130000Z
+DTEND:20261213T150000Z
 SUMMARY:SC Freiburg – VfL Wolfsburg
-DESCRIPTION:Frauen-Bundesliga · 12. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Frauen-Bundesliga · 12. Spieltag
 LOCATION:Dreisamstadion\, Freiburg
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1593186.ht
  ml
@@ -907,10 +907,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1593190@anstoss
 DTSTAMP:20261213T130000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART:20261213T130000Z
+DTEND:20261213T150000Z
 SUMMARY:SV Werder Bremen – Eintracht Frankfurt
-DESCRIPTION:Frauen-Bundesliga · 12. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Frauen-Bundesliga · 12. Spieltag
 LOCATION:Weserstadion Platz 11\, Bremen
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1593190.ht
  ml
@@ -918,20 +918,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1593188@anstoss
 DTSTAMP:20261213T130000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART:20261213T130000Z
+DTEND:20261213T150000Z
 SUMMARY:VfB Stuttgart – RB Leipzig
-DESCRIPTION:Frauen-Bundesliga · 12. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Frauen-Bundesliga · 12. Spieltag
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1593188.ht
  ml
 END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1593189@anstoss
 DTSTAMP:20261213T130000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART:20261213T130000Z
+DTEND:20261213T150000Z
 SUMMARY:1. FC Union Berlin – 1. FSV Mainz 05
-DESCRIPTION:Frauen-Bundesliga · 12. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Frauen-Bundesliga · 12. Spieltag
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1593189.ht
  ml
 END:VEVENT

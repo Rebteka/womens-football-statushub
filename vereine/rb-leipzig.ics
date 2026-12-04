@@ -154,10 +154,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1593188@anstoss
 DTSTAMP:20261213T130000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART:20261213T130000Z
+DTEND:20261213T150000Z
 SUMMARY:VfB Stuttgart – RB Leipzig
-DESCRIPTION:Frauen-Bundesliga · 12. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Frauen-Bundesliga · 12. Spieltag
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1593188.ht
  ml
 END:VEVENT
