@@ -193,10 +193,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1585120@anstoss
 DTSTAMP:20261219T160000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
+DTSTART:20261219T160000Z
+DTEND:20261219T180000Z
 SUMMARY:Lens – Paris FC
-DESCRIPTION:Première Ligue · 12. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Première Ligue · 12. Spieltag
 LOCATION:Degouve-Brabant Stadium\, Arras
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1585120.ht
  ml

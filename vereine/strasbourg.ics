@@ -130,10 +130,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1580965@anstoss
 DTSTAMP:20261219T160000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
+DTSTART:20261219T160000Z
+DTEND:20261219T180000Z
 SUMMARY:Strasbourg – Paris Saint Germain
-DESCRIPTION:Première Ligue · 12. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Première Ligue · 12. Spieltag
 LOCATION:Stade de la Meinau\, Strasbourg
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1580965.ht
  ml
