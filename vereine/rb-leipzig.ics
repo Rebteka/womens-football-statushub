@@ -164,10 +164,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1593196@anstoss
 DTSTAMP:20261220T130000Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTART:20261220T130000Z
+DTEND:20261220T150000Z
 SUMMARY:RB Leipzig – TSG Hoffenheim
-DESCRIPTION:Frauen-Bundesliga · 13. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Frauen-Bundesliga · 13. Spieltag
 LOCATION:Red Bull Arena\, Leipzig
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1593196.ht
  ml

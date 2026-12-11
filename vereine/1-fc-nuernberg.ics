@@ -163,10 +163,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1593191@anstoss
 DTSTAMP:20261220T130000Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTART:20261220T130000Z
+DTEND:20261220T150000Z
 SUMMARY:1. FC Nürnberg – SV Werder Bremen
-DESCRIPTION:Frauen-Bundesliga · 13. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Frauen-Bundesliga · 13. Spieltag
 LOCATION:Max-Morlock-Stadion\, Nuremberg
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1593191.ht
  ml

@@ -165,10 +165,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1593193@anstoss
 DTSTAMP:20261220T130000Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTART:20261220T130000Z
+DTEND:20261220T150000Z
 SUMMARY:Hamburger SV – FC Bayern München
-DESCRIPTION:Frauen-Bundesliga · 13. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Frauen-Bundesliga · 13. Spieltag
 LOCATION:Volksparkstadion\, Hamburg
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1593193.ht
  ml

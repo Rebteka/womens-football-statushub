@@ -90,10 +90,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1610761@anstoss
 DTSTAMP:20261220T150000Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTART:20261220T150000Z
+DTEND:20261220T170000Z
 SUMMARY:SL Benfica – Valadares Gaia
-DESCRIPTION:1a Divisão - Women · 8. Spieltag · Anstosszeit noch offen
+DESCRIPTION:1a Divisão - Women · 8. Spieltag
 LOCATION:Caixa Futebol Campus\, Seixal
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1610761.ht
  ml

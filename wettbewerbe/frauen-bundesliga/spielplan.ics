@@ -938,10 +938,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1593197@anstoss
 DTSTAMP:20261220T130000Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTART:20261220T130000Z
+DTEND:20261220T150000Z
 SUMMARY:VfL Wolfsburg – 1. FC Union Berlin
-DESCRIPTION:Frauen-Bundesliga · 13. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Frauen-Bundesliga · 13. Spieltag
 LOCATION:AOK Stadion\, Wolfsburg
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1593197.ht
  ml
@@ -949,10 +949,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1593194@anstoss
 DTSTAMP:20261220T130000Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTART:20261220T130000Z
+DTEND:20261220T150000Z
 SUMMARY:1. FC Köln – VfB Stuttgart
-DESCRIPTION:Frauen-Bundesliga · 13. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Frauen-Bundesliga · 13. Spieltag
 LOCATION:Franz-Kremer Stadion\, Cologne
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1593194.ht
  ml
@@ -960,10 +960,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1593192@anstoss
 DTSTAMP:20261220T130000Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTART:20261220T130000Z
+DTEND:20261220T150000Z
 SUMMARY:Eintracht Frankfurt – SC Freiburg
-DESCRIPTION:Frauen-Bundesliga · 13. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Frauen-Bundesliga · 13. Spieltag
 LOCATION:Stadion am Brentanobad\, Frankfurt
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1593192.ht
  ml
@@ -971,10 +971,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1593191@anstoss
 DTSTAMP:20261220T130000Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTART:20261220T130000Z
+DTEND:20261220T150000Z
 SUMMARY:1. FC Nürnberg – SV Werder Bremen
-DESCRIPTION:Frauen-Bundesliga · 13. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Frauen-Bundesliga · 13. Spieltag
 LOCATION:Max-Morlock-Stadion\, Nuremberg
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1593191.ht
  ml
@@ -982,10 +982,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1593193@anstoss
 DTSTAMP:20261220T130000Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTART:20261220T130000Z
+DTEND:20261220T150000Z
 SUMMARY:Hamburger SV – FC Bayern München
-DESCRIPTION:Frauen-Bundesliga · 13. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Frauen-Bundesliga · 13. Spieltag
 LOCATION:Volksparkstadion\, Hamburg
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1593193.ht
  ml
@@ -993,10 +993,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1593196@anstoss
 DTSTAMP:20261220T130000Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTART:20261220T130000Z
+DTEND:20261220T150000Z
 SUMMARY:RB Leipzig – TSG Hoffenheim
-DESCRIPTION:Frauen-Bundesliga · 13. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Frauen-Bundesliga · 13. Spieltag
 LOCATION:Red Bull Arena\, Leipzig
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1593196.ht
  ml
@@ -1004,10 +1004,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1593195@anstoss
 DTSTAMP:20261220T130000Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTART:20261220T130000Z
+DTEND:20261220T150000Z
 SUMMARY:1. FSV Mainz 05 – Bayer 04 Leverkusen
-DESCRIPTION:Frauen-Bundesliga · 13. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Frauen-Bundesliga · 13. Spieltag
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1593195.ht
  ml
 END:VEVENT

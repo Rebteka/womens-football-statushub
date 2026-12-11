@@ -87,10 +87,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1610762@anstoss
 DTSTAMP:20261220T150000Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTART:20261220T150000Z
+DTEND:20261220T170000Z
 SUMMARY:Sporting CP – Racing Power
-DESCRIPTION:1a Divisão - Women · 8. Spieltag · Anstosszeit noch offen
+DESCRIPTION:1a Divisão - Women · 8. Spieltag
 LOCATION:CGD Stadium Aurelio Pereira\, Alcochete
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1610762.ht
  ml
