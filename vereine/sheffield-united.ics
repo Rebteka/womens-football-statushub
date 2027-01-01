@@ -206,11 +206,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1609428@anstoss
 DTSTAMP:20270110T140000Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
+DTSTART:20270110T140000Z
+DTEND:20270110T160000Z
 SUMMARY:Nottingham Forest – Sheffield United
-DESCRIPTION:Women's Championship · 10. Spieltag · Anstosszeit noch offe
- n
+DESCRIPTION:Women's Championship · 10. Spieltag
 LOCATION:City Ground\, Nottingham
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1609428.ht
  ml

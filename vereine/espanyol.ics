@@ -165,10 +165,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1573673@anstoss
 DTSTAMP:20270110T160000Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
+DTSTART:20270110T160000Z
+DTEND:20270110T180000Z
 SUMMARY:Atletico Madrid – Espanyol
-DESCRIPTION:Liga F · 15. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Liga F · 15. Spieltag
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1573673.ht
  ml
 END:VEVENT

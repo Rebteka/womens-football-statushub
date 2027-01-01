@@ -163,10 +163,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1573674@anstoss
 DTSTAMP:20270110T160000Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
+DTSTART:20270110T160000Z
+DTEND:20270110T180000Z
 SUMMARY:FC Levante Badalona – Deportivo Alavés
-DESCRIPTION:Liga F · 15. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Liga F · 15. Spieltag
 LOCATION:Estadi Municipal de Badalona\, Badalona
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1573674.ht
  ml

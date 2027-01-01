@@ -1233,10 +1233,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1573672@anstoss
 DTSTAMP:20270110T160000Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
+DTSTART:20270110T160000Z
+DTEND:20270110T180000Z
 SUMMARY:Athletic Club – Deportivo de La Coruña
-DESCRIPTION:Liga F · 15. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Liga F · 15. Spieltag
 LOCATION:Lezama Facilities\, Lezama
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1573672.ht
  ml
@@ -1244,20 +1244,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1573673@anstoss
 DTSTAMP:20270110T160000Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
+DTSTART:20270110T160000Z
+DTEND:20270110T180000Z
 SUMMARY:Atletico Madrid – Espanyol
-DESCRIPTION:Liga F · 15. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Liga F · 15. Spieltag
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1573673.ht
  ml
 END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1573679@anstoss
 DTSTAMP:20270110T160000Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
+DTSTART:20270110T160000Z
+DTEND:20270110T180000Z
 SUMMARY:Sevilla – Valencia
-DESCRIPTION:Liga F · 15. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Liga F · 15. Spieltag
 LOCATION:Estadio Jesus Navas\, Sevilla
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1573679.ht
  ml
@@ -1265,10 +1265,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1573677@anstoss
 DTSTAMP:20270110T160000Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
+DTSTART:20270110T160000Z
+DTEND:20270110T180000Z
 SUMMARY:Madrid CFF – Real Sociedad
-DESCRIPTION:Liga F · 15. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Liga F · 15. Spieltag
 LOCATION:Estadio Fernando Torres\, Fuenlabrada
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1573677.ht
  ml
@@ -1276,20 +1276,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1573678@anstoss
 DTSTAMP:20270110T160000Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
+DTSTART:20270110T160000Z
+DTEND:20270110T180000Z
 SUMMARY:Real Madrid – Edf Logrono
-DESCRIPTION:Liga F · 15. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Liga F · 15. Spieltag
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1573678.ht
  ml
 END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1573675@anstoss
 DTSTAMP:20270110T160000Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
+DTSTART:20270110T160000Z
+DTEND:20270110T180000Z
 SUMMARY:Eibar – Barcelona
-DESCRIPTION:Liga F · 15. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Liga F · 15. Spieltag
 LOCATION:Estadio Municipal de Ipurua\, Eibar
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1573675.ht
  ml
@@ -1297,10 +1297,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1573674@anstoss
 DTSTAMP:20270110T160000Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
+DTSTART:20270110T160000Z
+DTEND:20270110T180000Z
 SUMMARY:FC Levante Badalona – Deportivo Alavés
-DESCRIPTION:Liga F · 15. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Liga F · 15. Spieltag
 LOCATION:Estadi Municipal de Badalona\, Badalona
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1573674.ht
  ml
@@ -1308,10 +1308,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1573676@anstoss
 DTSTAMP:20270110T160000Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
+DTSTART:20270110T160000Z
+DTEND:20270110T180000Z
 SUMMARY:Granada – Granad. Tenerife
-DESCRIPTION:Liga F · 15. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Liga F · 15. Spieltag
 LOCATION:Ciudad Deportiva del Granada
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1573676.ht
  ml

@@ -164,10 +164,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fixture-1573672@anstoss
 DTSTAMP:20270110T160000Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
+DTSTART:20270110T160000Z
+DTEND:20270110T180000Z
 SUMMARY:Athletic Club – Deportivo de La Coruña
-DESCRIPTION:Liga F · 15. Spieltag · Anstosszeit noch offen
+DESCRIPTION:Liga F · 15. Spieltag
 LOCATION:Lezama Facilities\, Lezama
 URL:https://rebteka.github.io/womens-football-statushub/spiele/1573672.ht
  ml
